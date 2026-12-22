@@ -23,10 +23,8 @@ department:
   name: Civil and Environmental Engineering
 author :
   name : Kathryn Hinkelman
-  email : khinkelman@psu.edu
+  email : kathryn.hinkelman@uvm.edu
   github : khinkelman
-#  twitter : khinkelman
-#  feedburner : feedname
 
 # The production_url is only used when full-domain names are needed
 # such as sitemap.txt 
