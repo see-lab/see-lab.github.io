@@ -13,11 +13,11 @@
   
 ### Papers
 - ES2026 LCA A Mensikova et al.
-- SimBUild2026 EnergyHub M Davari et al.
+- SimBuild2026 EnergyHub M Davari et al.
 
 ### Tools
 - fmLCA
 - LCA-Systems [Streamlit app](https://lca-systems.streamlit.app/)
 
 ## Site improvements
-- [] Update github link to direct to https://github.com/see-lab/see-lab.github.io
+- Update github link to direct to https://github.com/see-lab/see-lab.github.io
